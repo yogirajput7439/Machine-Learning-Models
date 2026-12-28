@@ -12,3 +12,5 @@ SVR (support vector regressor)
 Model Training with pruining
 
 I developed the Jobseeker Application using FastAPI RestAPI And Postgresql
+
+Used JWT Authentication and ROll based access 
